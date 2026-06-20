@@ -1,0 +1,7 @@
+{
+    "headers": {
+        "/**": {
+            "Content-Security-Policy": "default-src 'self'; script-src 'self' https://demo.magic899.up.railway.app; style-src 'self' https://fonts.googleapis.com; img-src 'self' data: https://demo.magic899.up.railway.app; connect-src 'self' https://demo.magic899.up.railway.app; font-src 'self' https://fonts.gstatic.com; object-src 'none'; upgrade-insecure-requests"
+        }
+    }
+}

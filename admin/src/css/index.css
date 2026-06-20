@@ -1,0 +1,13 @@
+@import "boxicons/css/boxicons.min.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@tailwind screens;
+@tailwind variants;
+
+@font-face {
+  font-family: "Impact";
+  src: url("/src/fonts/impact.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}

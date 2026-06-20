@@ -1,0 +1,10 @@
+{
+    "routesDirectory": "./src/routes",
+    "generatedRouteTree": "./src/gen/routeTree.gen.mts",
+    "routeFileIgnorePrefix": "-",
+    "quoteStyle": "single",
+    "autoCodeSplit": true,
+    "trailingSlash": true,
+    "cycleDetection": true,
+    "autoCodeSplitting": true
+}

@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "skipLibCheck": true,
+    "module": "NodeNext",
+    "moduleResolution": "nodenext",
+    "allowSyntheticDefaultImports": true,
+    "isolatedModules": true,
+    "jsx": "react-jsxdev"
+  },
+  "exclude": [
+    "server.ts"
+  ],
+  "include": [
+    "vite.config.mts",
+    "tailwind.config.mts",
+    "postcss.config.cts",
+  ]
+}

@@ -1,0 +1,41 @@
+progress
+
+Event Page
+
+- Changes of Model Structure
+- Content Rendering
+- Data Structure
+
+Next News Page
+
+- Change of Model Structure
+- Content Rendering
+- Data Structure
+
+-- in the future
+
+Life Style Page
+
+- 4 Winners
+
+- Advertisers
+
+- Title
+- Spotify Links
+- Price - 
+- Package name -
+- Desc 
+- Videos
+
+TASK: Add Extra layer of Security
+
+- CSP 100%
+- Purifer - 50%
+- CSRF 20%
+
+Email for details
+
+- Auto Reply
+- Required
+
+Hosted by. The Mightly Dash

@@ -1,0 +1,24 @@
+
+First
+
+Done 
+
+User creation must obtain an access code from the Admin, Head Manager, or Developer in order to create an account.
+
+Progress
+
+User Creation with AccessCode validity for 1 day - marked done
+User Creation change to AccessCode not reusable to other registration and automatically removed from database - marked in Progress
+
+Next
+
+News Creation must have an approval request to admin or headmanager
+the head manager will set approved to true if the post is approved, if not the post will be deleted.
+
+Coming upnext
+
+Concert Creation must have also an approval request to admin or headmanager
+the head manager will set approved to true if the post content is great, if not the post will be deleted
+
+
+Tunog Kalye
